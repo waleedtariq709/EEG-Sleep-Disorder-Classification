@@ -1,0 +1,16 @@
+ENSEMBLE MODEL CLASSIFICATION REPORT
+============================================================
+
+              precision    recall  f1-score   support
+
+     Healthy       0.79      0.84      0.81       375
+    Insomnia       0.79      0.86      0.82       375
+  Narcolepsy       0.83      0.87      0.85       375
+        NFLE       0.81      0.75      0.78       375
+         PLM       0.82      0.71      0.76       375
+         RBD       0.87      0.83      0.85       375
+         SDB       0.94      0.99      0.96       375
+
+    accuracy                           0.84      2625
+   macro avg       0.84      0.84      0.83      2625
+weighted avg       0.84      0.84      0.83      2625
